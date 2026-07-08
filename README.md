@@ -1,13 +1,14 @@
-:: My moon, my man.
-
-<img width="400" height="250" alt="17835019503537017521554958207102" src="https://github.com/user-attachments/assets/8fbb4be7-7ce5-4990-9c98-0fba9b9f2225" />
+--------♡  |◁      <img width="280" height="50" alt="17835104440662437992926344391836" src="https://github.com/user-attachments/assets/a265375b-6967-4172-926d-40e3072f1a36" />▷|  ↺--------
+<br>
+<img width="480" height="270" alt="17835019503537017521554958207102" src="https://github.com/user-attachments/assets/8fbb4be7-7ce5-4990-9c98-0fba9b9f2225" />
 
  ˗ˋˏ ♡ ˎˎˊ
  
 <img width="105" height="100" alt="17835045183566222986856522616095" src="https://github.com/user-attachments/assets/3245616e-3b15-4478-a5cc-3f9f0d753aa7" />
  <img width="105" height="100" alt="17835040586255900208589630604380" src="https://github.com/user-attachments/assets/56cbef87-6986-4704-b251-7cfbeb254616" /> <img width="105" height="100" alt="17835034378406850068100954897" src="https://github.com/user-attachments/assets/6cc54501-a73f-4388-9b6b-d7f8ad351e8e" /> <img width="105" height="100" alt="17835062907821821262266827601542" src="https://github.com/user-attachments/assets/b951caff-2bc3-4901-ae41-78327a97c82e" />
  <br>
-<img width="215" height="200" alt="1783507785664426804620409142872" src="https://github.com/user-attachments/assets/018cf298-870c-4d12-9cfd-ed97b5ed14d2" /> <img width="215" height="200" alt="17835079133431899082348958729919" src="https://github.com/user-attachments/assets/56252fbb-158d-4af3-be9b-de98fa5d85d2" />
+<img width="160" height="156" alt="1783507785664426804620409142872" src="https://github.com/user-attachments/assets/018cf298-870c-4d12-9cfd-ed97b5ed14d2" /> <img width="105" height="156" alt="17835111786917373018179155480470" src="https://github.com/user-attachments/assets/0a27cfb6-cf2c-496b-84a1-55c2483dd4d7" />
+ <img width="160" height="156" alt="17835079133431899082348958729919" src="https://github.com/user-attachments/assets/56252fbb-158d-4af3-be9b-de98fa5d85d2" />
 
  
  <br>
